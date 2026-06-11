@@ -1,1 +1,2 @@
 boot file
+updated the boot file structure
